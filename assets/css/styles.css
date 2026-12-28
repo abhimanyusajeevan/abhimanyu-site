@@ -4921,3 +4921,7 @@ img, video { max-width: 100%; height: auto; }
 
 /* keep reach-grid columns equal when a figure is wide */
 .reach-grid > .reach-item { min-width: 0; }
+
+/* rally name shown inside the result cell when the rally column is hidden on phones */
+.m-only-rally { display: none; }
+@media (max-width: 860px) { .m-only-rally { display: block; font-weight: 700; color: var(--text); margin-bottom: 4px; } }
