@@ -4918,3 +4918,6 @@ img, video { max-width: 100%; height: auto; }
   .signature-band .sig-telemetry { width: 100%; }
   .signature-band .tlm { flex: 1; }
 }
+
+/* keep reach-grid columns equal when a figure is wide */
+.reach-grid > .reach-item { min-width: 0; }
